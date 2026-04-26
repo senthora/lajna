@@ -1,5 +1,5 @@
 import { Button } from '@/components'
-import { MapContainer } from './MapContainer'
+import Map from './MapContainer'
 import styles from './LocationPage.module.css'
 
 export const LocationPage = () => {
@@ -12,7 +12,7 @@ export const LocationPage = () => {
                 <p className={styles.subtitle}>
                     Smije li pas ovdje biti bez lajne?
                 </p>
-                <MapContainer />
+                <Map/>
                 <p className={styles.helperText}>
                     Savjet: Klikni na kartu ili koristi svoju lokaciju
                 </p>
