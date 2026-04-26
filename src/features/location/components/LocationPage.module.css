@@ -1,0 +1,52 @@
+.page {
+    --font-text-color: #F3D4BF;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #4f7a6b;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--font-text-color);
+}
+
+.subtitle {
+    font-size: 14px;
+    text-align: center;
+    color: var(--font-text-color);
+}
+
+.helperText {
+    font-size: 13px;
+    text-align: center;
+    color: var(--font-text-color);
+}
+
+.status {
+    font-size: 14px;
+    text-align: center;
+}
+
+.divider {
+    height: 1px;
+    background-color: #ddd;
+}
+
+.disclaimer {
+    font-size: 12px;
+    text-align: center;
+    color: var(--font-text-color);
+}
