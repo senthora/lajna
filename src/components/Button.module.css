@@ -1,0 +1,20 @@
+.button {
+    --btn-text-color: #1D2C27;
+
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.primary {
+    background-color: #F3D4BF ;
+    color: var(--btn-text-color);
+}
+
+.secondary {
+    background-color: #fff;
+    color: var(--btn-text-color);
+}
