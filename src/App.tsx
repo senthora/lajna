@@ -1,10 +1,7 @@
+import { LocationPage } from '@/features/location'
+
 function App() {
-  return (
-      <main>
-        <h1>Lajna</h1>
-        <p>Smije li tvoj pas ovdje bez povodnika?</p>
-      </main>
-  )
+    return <LocationPage />
 }
 
 export default App
