@@ -17,7 +17,7 @@ export const LocationPage = () => {
                         (označene plavim) ili tap Moja lokacija za automatsko lociranje tvog uređaja.
                     </p>
                     <div className={styles.mapButtonWrapper}>
-                        <Button>
+                        <Button variant="primary">
                             📍 Moja lokacija
                         </Button>
                     </div>
@@ -38,7 +38,7 @@ export const LocationPage = () => {
                         rel="noopener noreferrer"
                         className={styles.infoLink}
                     >
-                        <Button>
+                        <Button variant="secondary">
                             📄 Gradska odluka o uvjetima i načinu držanja kućnih ljubimaca
                         </Button>
                     </a>

@@ -3,14 +3,6 @@
     border: none;
     border-radius: 9999px;
 
-    background: linear-gradient(
-            135deg,
-            #0d7a4a 0%,
-            #0a5d3a 50%,
-            #064e3b 100%
-    );
-    color: #FFD84A;
-
     font-family: var(--font-heading);
     font-size: 14px;
     font-weight: 700;
@@ -23,6 +15,16 @@
             transform 150ms ease,
             filter 150ms ease,
             opacity 150ms ease;
+}
+
+.primary {
+    background: var(--button-background-primary);
+    color: var(--button-color-primary);
+}
+
+.secondary {
+    background: var(--button-background-secondary);
+    color: var(--button-color-secondary);
 }
 
 .button:hover {
