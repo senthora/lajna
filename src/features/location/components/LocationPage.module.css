@@ -178,6 +178,14 @@
     font-weight: 600;
 }
 
+.descriptionWide {
+    max-width: 36rem;
+}
+
+.descriptionNarrow {
+    max-width: 25rem;
+}
+
 .mapSection {
     display: flex;
     flex-direction: column;

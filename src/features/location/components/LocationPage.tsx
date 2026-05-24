@@ -29,7 +29,7 @@ export const LocationPage = () => {
             </header>
             <section className={styles.mapSection}>
                 <div className={styles.mapToolbar}>
-                    <p className={styles.description}>
+                    <p className={`${styles.description} ${styles.descriptionWide}`}>
                         Pregledaj lokacije (plave zone) ili tap Moja lokacija za automatsko lociranje.
                     </p>
                     <div className={styles.mapButtonWrapper}>
@@ -43,8 +43,7 @@ export const LocationPage = () => {
                 </div>
             </section>
             <section className={styles.infoSection}>
-                <p className={styles.description}>
-                    Ako imaš psa kojeg zakon smatra opasnom pasminom,
+                <p className={`${styles.description} ${styles.descriptionNarrow}`}>
                     dodatno se informiraj jer za njih vrijede druga pravila.
                 </p>
                 <div className={styles.infoButtonWrapper}>
