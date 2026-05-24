@@ -9,30 +9,8 @@
 
     cursor: pointer;
 
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-
     transition:
             transform 150ms ease,
             filter 150ms ease,
             opacity 150ms ease;
-}
-
-.primary {
-    background: var(--button-background-primary);
-    color: var(--button-color-primary);
-}
-
-.secondary {
-    background: var(--button-background-secondary);
-    color: var(--button-color-secondary);
-}
-
-.button:hover {
-    transform: scale(1.02);
-    filter: brightness(1.1);
-}
-
-.button:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
 }

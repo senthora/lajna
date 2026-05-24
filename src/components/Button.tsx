@@ -1,18 +1,16 @@
 import * as React from 'react'
 import styles from './Button.module.css'
 
-type Variant = 'primary' | 'secondary'
-
 type Props = {
     children: React.ReactNode
-    variant?: Variant
+    className?: string
     disabled?: boolean
     onClick?: () => void
 }
 
 export const Button = ({
     children,
-    variant = 'primary',
+    className = '',
     disabled = false,
     onClick,
 }: Props) => {
@@ -20,7 +18,7 @@ export const Button = ({
         <button
             type="button"
             disabled={disabled}
-            className={`${styles.button} ${styles[variant]}`}
+            className={`${styles.button} ${className}`}
             onClick={onClick}
         >
             {children}

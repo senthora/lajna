@@ -11,6 +11,50 @@
     gap: 24px;
 }
 
+.primaryButton {
+    background: var(--button-background-primary);
+    color: var(--button-color-primary);
+
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.primaryButton:hover {
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+
+.primaryButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.documentButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #ffffff;
+    color: #0A5D3A;
+
+    box-shadow:
+            0 1px 2px rgba(0, 0, 0, 0.06),
+            0 1px 3px rgba(0, 0, 0, 0.1);
+
+    border: 1px solid rgba(6, 78, 59, 0.08);
+}
+
+.documentButton:hover {
+    filter: brightness(0.98);
+}
+
+.documentBadge {
+    color: rgba(10, 93, 58, 0.5);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
 .hero {
     position: relative;
     width: 100%;
