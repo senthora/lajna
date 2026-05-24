@@ -4,8 +4,8 @@ export const Footer = () => {
     return (
         <footer className={styles.footer}>
             <p className={styles.text}>
-                Stranica je isključivo informativna i može odstupati od
-                stvarnog stanja.
+                Stranica je isključivo informativna, made by vlasnici dva mix terijera jer... terijeri.
+                Nije financirana od Grada Zagreba i nije službena.
             </p>
 
             <p className={styles.signature}>
