@@ -1,20 +1,17 @@
-/* Reset */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+@import './styles/variables.css';
 
-/* Base */
 html, body, #root {
   height: 100%;
+  background-color: var(--color-background);
+  font-family: var(--font-body);
 }
 
 body {
-  font-family: system-ui, sans-serif;
-  line-height: 1.5;
-  background-color: #ffffff;
-  color: #111111;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  color: var(--font-color);
+  line-height: 1.625;
 }

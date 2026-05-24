@@ -1,35 +1,50 @@
-import { Button } from '@/components'
-import Map from './MapContainer'
 import styles from './LocationPage.module.css'
+
+import Map from './MapContainer'
+import HeroCard from "./HeroCard";
+import {Button} from "@/components";
+import {Footer} from "@/features/location/components/Footer.tsx";
 
 export const LocationPage = () => {
     return (
-        <div className={styles.page}>
-            <div className={styles.container}>
-                <h1 className={styles.title}>
-                    Lajna?
-                </h1>
-                <p className={styles.subtitle}>
-                    Smije li pas ovdje biti bez lajne?
+        <main className={styles.page}>
+            <HeroCard />
+            <section className={styles.mapSection}>
+                <div className={styles.mapToolbar}>
+                    <p className={styles.description}>
+                        Na karti su plavim označene lokacije na kojima je prema Odluci
+                        Grada Zagreba dozvoljeno psa šetati bez lajne. Pregledaj lokacije
+                        (označene plavim) ili tap Moja lokacija za automatsko lociranje tvog uređaja.
+                    </p>
+                    <div className={styles.mapButtonWrapper}>
+                        <Button>
+                            📍 Moja lokacija
+                        </Button>
+                    </div>
+                </div>
+                <div className={styles.mapCard}>
+                    <Map />
+                </div>
+            </section>
+            <section className={styles.infoSection}>
+                <p className={styles.description}>
+                    Ako imaš psa kojeg zakon smatra opasnom pasminom,
+                    dodatno se informiraj jer za njih vrijede druga pravila.
                 </p>
-                <Map/>
-                <p className={styles.helperText}>
-                    Savjet: Klikni na kartu ili koristi svoju lokaciju
-                </p>
-                <Button>
-                    Moja lokacija
-                </Button>
-                <Button variant="secondary">
-                    Učitaj GeoJSON
-                </Button>
-                <p className={styles.status}>
-                    Učitano zona: 0
-                </p>
-                <div className={styles.divider} />
-                <p className={styles.disclaimer}>
-                    Podaci su informativni i mogu odstupati od stvarnog stanja.
-                </p>
-            </div>
-        </div>
+                <div className={styles.infoButtonWrapper}>
+                    <a
+                        href="https://www.zagreb.hr/userdocsimages/Poljoprivreda/Savjetovanje%20s%20javnošću/Odluka%20o%20uvjetima%20i%20načinu%20držanja%20kućnih%20ljubimaca.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.infoLink}
+                    >
+                        <Button>
+                            📄 Gradska odluka o uvjetima i načinu držanja kućnih ljubimaca
+                        </Button>
+                    </a>
+                </div>
+            </section>
+            <Footer/>
+        </main>
     )
 }

@@ -1,22 +1,22 @@
+import * as React from 'react'
 import styles from './Button.module.css'
-import * as React from "react";
-
-type ButtonVariant = 'primary' | 'secondary'
 
 type Props = {
     children: React.ReactNode
-    variant?: ButtonVariant
+    disabled?: boolean
     onClick?: () => void
 }
 
 export const Button = ({
     children,
-    variant = 'primary',
+    disabled = false,
     onClick,
 }: Props) => {
     return (
         <button
-            className={`${styles.button} ${styles[variant]}`}
+            type="button"
+            disabled={disabled}
+            className={styles.button}
             onClick={onClick}
         >
             {children}
