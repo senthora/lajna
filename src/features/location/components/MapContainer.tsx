@@ -1,5 +1,5 @@
-import { MapContainer, TileLayer, Polygon, Circle } from 'react-leaflet'
-import { dogAreas, isPolygon, isPoint } from '@/api'
+import { MapContainer, TileLayer, Polygon } from 'react-leaflet'
+import { dogAreas, isPolygon } from '@/api'
 
 export const Map = () => {
     return (
@@ -20,15 +20,6 @@ export const Map = () => {
                             positions={feature.geometry.coordinates.map((ring) =>
                                 ring.map(toLatLng)
                             )}
-                        />
-                    )
-                }
-                if (isPoint(feature)) {
-                    return (
-                        <Circle
-                            key={feature.properties.id}
-                            center={toLatLng(feature.geometry.coordinates)}
-                            radius={feature.properties.radius ?? 50}
                         />
                     )
                 }
