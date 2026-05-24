@@ -33,7 +33,7 @@ export const LocationPage = () => {
                         Pregledaj lokacije (plave zone) ili tap Moja lokacija za automatsko lociranje.
                     </p>
                     <div className={styles.mapButtonWrapper}>
-                        <Button variant="primary">
+                        <Button className={styles.primaryButton}>
                             📍 Moja lokacija
                         </Button>
                     </div>
@@ -54,8 +54,8 @@ export const LocationPage = () => {
                         rel="noopener noreferrer"
                         className={styles.infoLink}
                     >
-                        <Button variant="secondary">
                             📄 Gradska odluka o uvjetima i načinu držanja kućnih ljubimaca
+                        <Button className={styles.documentButton}>
                         </Button>
                     </a>
                 </div>
