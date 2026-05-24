@@ -3,7 +3,6 @@ import styles from './LocationPage.module.css'
 import Map from './MapContainer'
 import HeroCard from "./HeroCard";
 import {Button} from "@/components";
-import {Footer} from "@/features/location/components/Footer.tsx";
 
 export const LocationPage = () => {
     return (
@@ -44,7 +43,15 @@ export const LocationPage = () => {
                     </a>
                 </div>
             </section>
-            <Footer/>
+            <footer className={styles.footer}>
+                <p className={styles.footerText}>
+                    Stranica je isključivo informativna, made by vlasnici dva mix terijera jer... terijeri.
+                    Nije financirana od Grada Zagreba i nije službena.
+                </p>
+                <p className={styles.footerSignature}>
+                    Senthora 2026.
+                </p>
+            </footer>
         </main>
     )
 }
