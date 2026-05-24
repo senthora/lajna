@@ -30,9 +30,7 @@ export const LocationPage = () => {
             <section className={styles.mapSection}>
                 <div className={styles.mapToolbar}>
                     <p className={styles.description}>
-                        Na karti su plavim označene lokacije na kojima je prema Odluci
-                        Grada Zagreba dozvoljeno psa šetati bez lajne. Pregledaj lokacije
-                        (označene plavim) ili tap Moja lokacija za automatsko lociranje tvog uređaja.
+                        Pregledaj lokacije (plave zone) ili tap Moja lokacija za automatsko lociranje.
                     </p>
                     <div className={styles.mapButtonWrapper}>
                         <Button variant="primary">
