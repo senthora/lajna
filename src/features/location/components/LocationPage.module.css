@@ -11,6 +11,119 @@
     gap: 24px;
 }
 
+.hero {
+    position: relative;
+    width: 100%;
+    max-width: 576px;
+
+    margin: 0 auto;
+    padding-top: 48px;
+}
+
+.halo {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+
+    width: 96px;
+    height: 96px;
+
+    transform: translateX(-50%);
+
+    background: rgba(255, 216, 74, 0.2);
+    filter: blur(48px);
+
+    pointer-events: none;
+}
+
+.logoWrapper {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 2;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+
+    border-radius: 9999px;
+    object-fit: contain;
+
+    filter: drop-shadow(0 10px 20px rgba(6, 78, 59, 0.35));
+}
+
+.logoShadow {
+    position: absolute;
+    bottom: 17px;
+    left: 50%;
+
+    width: 40px;
+    height: 8px;
+
+    transform: translateX(-50%);
+
+    border-radius: 9999px;
+
+    background: rgba(0, 0, 0, 0.1);
+    filter: blur(4px);
+}
+
+.heroCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    padding: 48px 20px 24px;
+    border-radius: 28px;
+
+    text-align: center;
+
+    background: #ffffff;
+    border: 1px solid rgba(6, 78, 59, 0.05);
+
+    box-shadow: 0 16px 40px rgba(6, 78, 59, 0.08);
+}
+
+.heroDescription {
+    max-width: 28rem;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.locationChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 6px 12px;
+    border-radius: 9999px;
+
+    background: #f9f9f6;
+    border: 1px solid rgba(6, 78, 59, 0.1);
+
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+
+    color: #064e3b;
+}
+
+.locationDot {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 9999px;
+
+    background: #ffd84a;
+}
+
 .description {
     margin: 0 auto;
     max-width: 36rem;
@@ -86,4 +199,23 @@
     color: #000000;
     font-weight: 700;
     opacity: 0.7;
+}
+
+@media (min-width: 640px) {
+    .hero {
+        padding-top: 56px;
+    }
+
+    .logo {
+        width: 96px;
+        height: 96px;
+    }
+
+    .heroCard {
+        padding: 56px 32px 32px;
+    }
+
+    .heroDescription {
+        font-size: 16px;
+    }
 }
