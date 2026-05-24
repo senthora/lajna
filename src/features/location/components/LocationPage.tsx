@@ -46,7 +46,7 @@ export const LocationPage = () => {
             <footer className={styles.footer}>
                 <p className={styles.footerText}>
                     Stranica je isključivo informativna, made by vlasnici dva mix terijera jer... terijeri.
-                    Nije financirana od Grada Zagreba i nije službena.
+                    Lajna nije službena aplikacija Grada Zagreba i ne predstavlja zakonsko tumačenje propisa.
                 </p>
                 <p className={styles.footerSignature}>
                     Senthora 2026.
