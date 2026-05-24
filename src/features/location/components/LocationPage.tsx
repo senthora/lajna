@@ -55,7 +55,7 @@ export const LocationPage = () => {
                         className={styles.infoLink}
                     >
                         <Button className={styles.documentButton}>
-                            <span>Gradska odluka o uvjetima i načinu držanja kućnih ljubimaca</span>
+                            <span>GZ Odluka o držanju ljubimaca</span>
                             <span className={styles.documentBadge}>PDF</span>
                         </Button>
                     </a>
