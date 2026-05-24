@@ -44,6 +44,7 @@ export const LocationPage = () => {
             </section>
             <section className={styles.infoSection}>
                 <p className={`${styles.description} ${styles.descriptionNarrow}`}>
+                    ⚠️ Ako imaš psa kojeg zakon smatra opasnom pasminom,
                     dodatno se informiraj jer za njih vrijede druga pravila.
                 </p>
                 <div className={styles.infoButtonWrapper}>
