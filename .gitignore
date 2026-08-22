@@ -18,5 +18,5 @@ yarn-error.log*
 pnpm-debug.log*
 
 # IDE
-.vscode/
-.idea/
+.idea/*
+!.idea/codeStyles/
