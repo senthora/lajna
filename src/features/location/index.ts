@@ -1,1 +1,1 @@
-export { LocationPage } from "./components/LocationPage"
+export { LocationPage } from './components/LocationPage'

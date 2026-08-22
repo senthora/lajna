@@ -1,19 +1,10 @@
 :root {
-    --color-background: #F9F9F6;
-    --font-heading: Sora, sans-serif;
-    --font-body: Manrope, sans-serif;
-    --font-color: rgba(6, 78, 59, 0.8);
-    --button-background-primary: linear-gradient(
-            135deg,
-            #0d7a4a 0%,
-            #0a5d3a 50%,
-            #064e3b 100%
-    );
-    --button-color-primary: #FFD84A;
-    --button-background-secondary: linear-gradient(
-            135deg,
-            #E5D9A9 0%,
-            #DCCB8B 100%
-    );
-    --button-color-secondary: #0A5D3A;
+  --color-background: #f9f9f6;
+  --font-heading: Sora, sans-serif;
+  --font-body: Manrope, sans-serif;
+  --font-color: rgba(6, 78, 59, 0.8);
+  --button-background-primary: linear-gradient(135deg, #0d7a4a 0%, #0a5d3a 50%, #064e3b 100%);
+  --button-color-primary: #ffd84a;
+  --button-background-secondary: linear-gradient(135deg, #e5d9a9 0%, #dccb8b 100%);
+  --button-color-secondary: #0a5d3a;
 }

@@ -1,16 +1,16 @@
 .button {
-    padding: 12px 24px;
-    border: none;
-    border-radius: 9999px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 9999px;
 
-    font-family: var(--font-heading);
-    font-size: 14px;
-    font-weight: 700;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
 
-    cursor: pointer;
+  cursor: pointer;
 
-    transition:
-            transform 150ms ease,
-            filter 150ms ease,
-            opacity 150ms ease;
+  transition:
+    transform 150ms ease,
+    filter 150ms ease,
+    opacity 150ms ease;
 }
