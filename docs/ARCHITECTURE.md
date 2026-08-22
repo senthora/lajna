@@ -49,8 +49,8 @@ Shared module for accessing external data sources.
 **Responsibilities**
 
 - Perform HTTP requests (e.g. `fetch`)
-- Load external data (e.g. GeoJSON)
-- Parse responses (e.g. JSON)
+- Load external data (e.g., GeoJSON)
+- Parse responses (e.g., JSON)
 
 **Rules**
 
@@ -58,7 +58,7 @@ Shared module for accessing external data sources.
 
 ### `components/`
 
-Shared UI components used across multiple features.
+Shared UI components are used across multiple features.
 
 **Responsibilities**
 
@@ -75,14 +75,14 @@ Shared UI components used across multiple features.
 
 ### `features/`
 
-Feature modules represent application bounded contexts.
+Feature modules represent application-bounded contexts.
 Each feature contains UI components, state managed through hooks, and domain logic implemented as pure functions.
 
 **Responsibilities**
 
 - Define feature UI
 - Implement feature state and application logic
-- Integrate with data access layer when needed
+- Integrate with the data access layer when needed
 
 **Rules**
 
@@ -93,12 +93,12 @@ Each feature contains UI components, state managed through hooks, and domain log
 
 ### `hooks/`
 
-Shared React hooks providing reusable application behavior across features.
+Shared React hooks provide reusable application behavior across features.
 
 **Responsibilities**
 
 - Encapsulate reusable stateful logic
-- Implement cross-feature behaviors (e.g. polling, delayed loading)
+- Implement cross-feature behaviors (e.g., polling, delayed loading)
 - Coordinate UI behavior without rendering UI
 
 **Rules**
