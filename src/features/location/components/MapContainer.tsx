@@ -1,9 +1,11 @@
 import { MapContainer, Polygon, TileLayer } from 'react-leaflet'
 import { dogAreas, isPolygon } from '@/api'
 
+import styles from './MapContainer.module.css'
+
 const Map = () => {
   return (
-    <MapContainer center={[45.815, 15.981]} zoom={13} style={{ height: '100%', width: '100%' }}>
+    <MapContainer center={[45.815, 15.981]} zoom={13} className={styles.mapContainer}>
       <TileLayer
         attribution="&copy; OpenStreetMap contributors"
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
