@@ -20,3 +20,6 @@ pnpm-debug.log*
 # IDE
 .idea/*
 !.idea/codeStyles/
+
+# Playwright
+.playwright-mcp
