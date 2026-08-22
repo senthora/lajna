@@ -15,7 +15,10 @@
     "format:check": "prettier --check .",
     "stylelint": "stylelint \"**/*.css\"",
     "stylelint:fix": "stylelint \"**/*.css\" --fix",
-    "knip": "knip"
+    "typecheck": "tsc -b",
+    "knip": "knip",
+    "qualitycheck": "run-s --continue-on-error format:check lint stylelint typecheck knip",
+    "verify": "run-s qualitycheck"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
