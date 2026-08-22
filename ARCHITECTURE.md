@@ -19,7 +19,6 @@ src/
   hooks/       # shared reusable hooks (stateful logic)
   utils/       # shared pure utility functions
   App.tsx      # root UI
-  routes.ts    # route configuration
   main.tsx     # application bootstrap
 ```
 
@@ -124,15 +123,6 @@ Shared pure utility functions used across the application.
 - Utilities must not import from `features/` or `components/`
 - Utilities must be framework-agnostic where possible
 
-### `routes.ts`
-
-Application route configuration.
-
-**Responsibilities**
-
-- Define the route map
-- Map URL paths to feature pages
-
 ### `App.tsx`
 
 Root application component.
@@ -140,7 +130,7 @@ Root application component.
 **Responsibilities**
 
 - Define the global application layout
-- Render application routes
+- Render feature pages
 - Compose shared layout components
 - Provide application-wide providers
 
@@ -164,9 +154,7 @@ features/   → components/
 features/   → hooks/
 features/   → utils/
 
-routes.ts   → features/
-
-App.tsx     → routes.ts
+App.tsx     → features/
 App.tsx     → components/
 
 main.tsx    → App.tsx
