@@ -1,7 +1,7 @@
 import { MapContainer, TileLayer, Polygon } from 'react-leaflet'
 import { dogAreas, isPolygon } from '@/api'
 
-export const Map = () => {
+const Map = () => {
   return (
     <MapContainer center={[45.815, 15.981]} zoom={13} style={{ height: '100%', width: '100%' }}>
       <TileLayer

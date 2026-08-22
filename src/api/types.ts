@@ -1,6 +1,6 @@
-export type DogAreaSource = 'osm' | 'manual' | 'zagreb'
+type DogAreaSource = 'osm' | 'manual' | 'zagreb'
 
-export type DogAreaProperties =
+type DogAreaProperties =
   | {
       id: number
       name?: string
@@ -19,7 +19,7 @@ export type PolygonGeometry = {
   coordinates: number[][][]
 }
 
-export type PointGeometry = {
+type PointGeometry = {
   type: 'Point'
   coordinates: [number, number]
 }
@@ -38,7 +38,3 @@ export type DogAreasCollection = {
 export const isPolygon = (
   feature: DogAreaFeature,
 ): feature is DogAreaFeature & { geometry: PolygonGeometry } => feature.geometry.type === 'Polygon'
-
-export const isPoint = (
-  feature: DogAreaFeature,
-): feature is DogAreaFeature & { geometry: PointGeometry } => feature.geometry.type === 'Point'
