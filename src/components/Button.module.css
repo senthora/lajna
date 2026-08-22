@@ -2,7 +2,7 @@
   padding: 12px 24px;
   border: none;
   border-radius: 9999px;
-  font-family: var(--font-heading);
+  font-family: var(--font-heading), serif;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
