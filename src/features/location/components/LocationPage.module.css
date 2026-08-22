@@ -231,4 +231,9 @@
   .heroDescription {
     font-size: 16px;
   }
+
+  .mapCard {
+    max-width: 640px;
+    margin: 0 auto;
+  }
 }
