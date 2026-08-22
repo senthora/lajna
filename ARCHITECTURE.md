@@ -11,7 +11,7 @@ Shared infrastructure, reusable UI, and shared logic live in top-level modules.
 
 **Project layout:**
 
-```
+```text
 src/
   api/         # shared data access
   features/    # feature modules
@@ -36,7 +36,7 @@ Frontend uses **CSS Modules** for component-level styling.
 
 **Example**
 
-```
+```text
 Button.tsx
 Button.module.css
 ```
@@ -158,7 +158,7 @@ Application entry point.
 
 Allowed module dependencies:
 
-```
+```text
 features/   → api/
 features/   → components/
 features/   → hooks/
