@@ -144,6 +144,13 @@ Application entry point.
 - Mount `App` to the DOM
 - Initialize global providers
 
+## Imports
+
+**Rules**
+
+- A module is imported through its `index.ts`, never through an internal file path
+- Applies to `api/`, `components/`, `hooks/`, `utils/`, and `features/<feature>/`
+
 ## Dependencies
 
 Allowed module dependencies:
