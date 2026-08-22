@@ -2,13 +2,10 @@
   padding: 12px 24px;
   border: none;
   border-radius: 9999px;
-
   font-family: var(--font-heading);
   font-size: 14px;
   font-weight: 700;
-
   cursor: pointer;
-
   transition:
     transform 150ms ease,
     filter 150ms ease,
