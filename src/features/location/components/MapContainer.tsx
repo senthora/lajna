@@ -1,4 +1,4 @@
-import { MapContainer, TileLayer, Polygon } from 'react-leaflet'
+import { MapContainer, Polygon, TileLayer } from 'react-leaflet'
 import { dogAreas, isPolygon } from '@/api'
 
 const Map = () => {

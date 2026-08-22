@@ -1,5 +1,5 @@
 import raw from './dogAreas.json'
-import type { DogAreasCollection, DogAreaFeature } from './types'
+import type { DogAreaFeature, DogAreasCollection } from './types'
 
 const collection = raw as DogAreasCollection
 
