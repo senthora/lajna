@@ -1,5 +1,11 @@
 @import url('./styles/variables.css');
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html,
 body,
 #root {
