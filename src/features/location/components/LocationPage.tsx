@@ -24,14 +24,6 @@ export const LocationPage = () => {
         </div>
       </header>
       <section className={styles.mapSection}>
-        <div className={styles.mapToolbar}>
-          <p className={`${styles.description} ${styles.descriptionWide}`}>
-            Pregledaj lokacije (plave zone) ili tap Moja lokacija za automatsko lociranje.
-          </p>
-          <div className={styles.mapButtonWrapper}>
-            <Button className={styles.primaryButton}>📍 Moja lokacija</Button>
-          </div>
-        </div>
         <div className={styles.mapCard}>
           <Map />
         </div>
