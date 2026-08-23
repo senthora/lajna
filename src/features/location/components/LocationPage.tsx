@@ -14,8 +14,7 @@ export const LocationPage = () => {
         </div>
         <div className={styles.heroCard}>
           <p className={styles.heroDescription}>
-            Ne lajemo bezveze! Baci oko na mapu i saznaj na kojim zagrebačkim lokacijama pas smije
-            bez lajne.
+            Baci oko na mapu i saznaj na kojim lokacijama pas smije bez lajne.
           </p>
           <div className={styles.locationChip}>
             <span className={styles.locationDot} />
